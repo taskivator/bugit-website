@@ -4,7 +4,7 @@
 
 Copyright (c) 2026 Taskivator. All Rights Reserved.
 
-**最后更新：2026年10月17日**
+**最后更新：2026年12月26日**
 
 本政策说明当您使用 BugIt 网站（bugit.dev）、BugIt Portal（账户、购买及许可证管理）以及 BugIt QA Agent 软件时，我们会处理哪些个人数据，以及您拥有哪些选择与权利。
 
@@ -89,7 +89,7 @@ bugit.dev 提供一项免费预览，可将一段粗略的笔记转换为示例�
 
 我们使用服务提供商完成身份验证与托管、支付处理、交易邮件、网站分发与安全、Portal 助手和免费网页预览的 AI 回答，以及基于同意的广告衡量。这些提供商仅处理为我们提供服务所必需的信息，且不得将其用于自身目的。
 
-主要提供商为 Supabase（账户与数据库）、Stripe（支付、退款与争议）、Vercel（Portal 托管）、Cloudflare（网站分发、安全与无 Cookie 分析，以及免费网页预览中的机器人验证）、Resend（交易邮件）、Anthropic（Portal 助手和免费网页预览的 AI 回答）以及 Google（广告衡量，仅在您同意时）。
+主要提供商为 Supabase（账户与数据库）、Stripe（支付、退款与争议）、Vercel（Portal 托管）、Cloudflare（网站分发、安全与无 Cookie 分析，以及免费网页预览中的机器人验证，以及交易邮件的备用发送）、Resend（交易邮件）、Anthropic（Portal 助手和免费网页预览的 AI 回答）以及 Google（广告衡量，仅在您同意时）。
 
 其中部分提供商在您所在国家/地区以外运营，包括美国。当个人数据发生跨境传输时，我们依据该提供商提供的数据保护条款。
 

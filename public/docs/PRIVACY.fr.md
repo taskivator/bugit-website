@@ -4,7 +4,7 @@
 
 Copyright (c) 2026 Taskivator. All Rights Reserved.
 
-**Dernière mise à jour : 17 octobre 2026**
+**Dernière mise à jour : 26 décembre 2026**
 
 La présente politique explique quelles données personnelles nous traitons lorsque
 vous utilisez le site web BugIt (bugit.dev), le BugIt Portal (gestion du compte, des
@@ -195,7 +195,7 @@ leurs services et ne sont pas autorisés à les utiliser à leurs propres fins.
 
 Les principaux prestataires sont Supabase (comptes et base de données), Stripe (paiements,
 remboursements et litiges), Vercel (hébergement du Portal), Cloudflare (diffusion et sécurité
-du site web, analytique sans cookie et vérification anti-robot de l'aperçu web gratuit), Resend (e-mails transactionnels), Anthropic (réponses par
+du site web, analytique sans cookie et vérification anti-robot de l'aperçu web gratuit ; et envoi de secours des e-mails transactionnels), Resend (e-mails transactionnels), Anthropic (réponses par
 IA de l'assistant du Portal et de l'aperçu web gratuit) et Google (mesure publicitaire, uniquement avec votre
 consentement).
 
