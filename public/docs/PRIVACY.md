@@ -201,7 +201,7 @@ are required to keep.
 
 The website uses essential cookies to function. Advertising cookies are off by
 default and load only if you turn them on in the cookie banner or under **Cookie
-preferences**. We use Cloudflare Web Analytics for general site performance, which
+preferences**. We use Cloudflare Web Analytics on the website and the Portal for general site performance, which
 is cookieless and does not track you across sites. You can change or withdraw your
 choice at any time.
 

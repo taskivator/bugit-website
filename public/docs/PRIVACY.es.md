@@ -220,7 +220,7 @@ estamos obligados a conservar.
 El sitio web utiliza cookies esenciales para funcionar. Las cookies publicitarias
 están desactivadas de forma predeterminada y solo se cargan si usted las activa en el
 aviso de cookies o en **Preferencias de cookies**. Utilizamos Cloudflare Web
-Analytics para conocer el rendimiento general del sitio; funciona sin cookies y no le
+Analytics en el sitio web y en el Portal para conocer el rendimiento general del sitio; funciona sin cookies y no le
 rastrea entre sitios. Puede cambiar o retirar su decisión en cualquier momento.
 
 El vídeo de introducción del sitio web es un enlace a YouTube. Hasta que lo siga, la página solo muestra una imagen servida por bugit.dev y no carga nada de YouTube. Al seguir el enlace, youtube.com se abre en una pestaña nueva, donde YouTube trata su visita conforme a sus propias políticas de privacidad y de cookies. Su elección de cookies en bugit.dev no controla lo que hace YouTube.

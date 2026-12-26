@@ -229,7 +229,7 @@ l'exception des pièces que nous devons conserver.
 Le site web utilise des cookies essentiels à son fonctionnement. Les cookies
 publicitaires sont désactivés par défaut et ne sont chargés que si vous les activez
 dans le bandeau cookies ou dans **Préférences cookies**. Nous utilisons Cloudflare
-Web Analytics pour connaître les performances générales du site ; cet outil
+Web Analytics sur le site et le Portal pour connaître les performances générales du site ; cet outil
 fonctionne sans cookie et ne vous suit pas d'un site à l'autre. Vous pouvez modifier
 ou retirer votre choix à tout moment.
 

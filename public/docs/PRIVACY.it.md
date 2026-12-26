@@ -223,7 +223,7 @@ documenti che siamo tenuti a conservare.
 
 Il sito web utilizza cookie essenziali per funzionare. I cookie pubblicitari sono
 disattivati per impostazione predefinita e vengono caricati solo se Lei li attiva nel
-banner dei cookie o in **Preferenze cookie**. Utilizziamo Cloudflare Web Analytics per
+banner dei cookie o in **Preferenze cookie**. Utilizziamo Cloudflare Web Analytics sul sito web e sul Portal per
 misurare le prestazioni generali del sito: funziona senza cookie e non La traccia da
 un sito all'altro. Può modificare o revocare la Sua scelta in qualsiasi momento.
 

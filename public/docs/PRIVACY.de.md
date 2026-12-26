@@ -226,7 +226,7 @@ der Unterlagen, die wir aufbewahren müssen.
 Die Website verwendet notwendige Cookies, um zu funktionieren. Werbe-Cookies sind
 standardmäßig ausgeschaltet und werden nur geladen, wenn Sie sie im Cookie Banner
 oder unter **Cookie Einstellungen** aktivieren. Für die allgemeine
-Website-Performance nutzen wir Cloudflare Web Analytics; dies kommt ohne Cookies aus
+Performance der Website und des Portals nutzen wir Cloudflare Web Analytics; dies kommt ohne Cookies aus
 und verfolgt Sie nicht websiteübergreifend. Sie können Ihre Entscheidung jederzeit
 ändern oder widerrufen.
 

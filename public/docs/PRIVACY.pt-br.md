@@ -215,7 +215,7 @@ que somos obrigados a manter.
 
 O site usa cookies essenciais para funcionar. Cookies de publicidade ficam
 desativados por padrão e só são carregados se você os ativar no aviso de cookies ou
-em **Preferências de cookies**. Usamos o Cloudflare Web Analytics para acompanhar o
+em **Preferências de cookies**. Usamos o Cloudflare Web Analytics no site e no Portal para acompanhar o
 desempenho geral do site; ele funciona sem cookies e não rastreia você entre sites.
 Você pode alterar ou retirar sua escolha a qualquer momento.
 

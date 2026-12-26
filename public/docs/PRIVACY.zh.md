@@ -107,7 +107,7 @@ bugit.dev 提供一项免费预览，可将一段粗略的笔记转换为示例�
 
 ## Cookie 与广告
 
-本网站使用运行所必需的 Cookie。广告 Cookie 默认关闭，仅在您通过 Cookie 提示条或 **Cookie 偏好设置**开启后才会加载。我们使用 Cloudflare Web Analytics 了解网站整体性能，该服务不使用 Cookie，也不会跨站点追踪您。您可以随时更改或撤回您的选择。
+本网站使用运行所必需的 Cookie。广告 Cookie 默认关闭，仅在您通过 Cookie 提示条或 **Cookie 偏好设置**开启后才会加载。我们使用 Cloudflare Web Analytics 了解网站和 Portal 的整体性能，该服务不使用 Cookie，也不会跨站点追踪您。您可以随时更改或撤回您的选择。
 
 网站上的介绍视频是一个指向 YouTube 的链接。在您打开该链接之前，页面只显示由 bugit.dev 提供的图片，不会从 YouTube 加载任何内容。打开链接后，youtube.com 会在新标签页中打开，YouTube 将依据其自身的隐私政策和 Cookie 政策处理您的访问。您在 bugit.dev 上的 Cookie 选择并不控制 YouTube 的行为。
 
