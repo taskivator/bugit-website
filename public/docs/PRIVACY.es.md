@@ -187,7 +187,7 @@ tratan únicamente la información necesaria para prestarnos sus servicios y no 
 utilizarla para sus propios fines.
 
 Los principales proveedores son Supabase (cuentas y base de datos), Stripe (pagos, reembolsos
-y reclamaciones), Vercel (alojamiento del Portal), Cloudflare (entrega y seguridad del sitio
+y reclamaciones), Cloudflare (alojamiento del Portal, entrega y seguridad del sitio
 web, analítica sin cookies y la comprobación anti bots de la vista previa web gratuita; y envío de respaldo del correo transaccional), Resend (correo transaccional), Anthropic (respuestas de IA del
 asistente del Portal y de la vista previa web gratuita) y Google (medición publicitaria, solo con su consentimiento).
 

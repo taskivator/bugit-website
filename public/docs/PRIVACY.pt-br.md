@@ -182,7 +182,7 @@ as informações necessárias para nos prestar seus serviços e não podem usá-
 próprios.
 
 Os principais prestadores são Supabase (contas e banco de dados), Stripe (pagamentos,
-reembolsos e contestações), Vercel (hospedagem do Portal), Cloudflare (entrega e segurança do
+reembolsos e contestações), Cloudflare (hospedagem do Portal, entrega e segurança do
 site, análise sem cookies e a verificação antirrobô da prévia web gratuita; e envio reserva de e-mail transacional), Resend (e-mail
 transacional), Anthropic (respostas com IA do assistente do Portal e da prévia web gratuita) e
 Google (medição de publicidade, somente com o seu consentimento).

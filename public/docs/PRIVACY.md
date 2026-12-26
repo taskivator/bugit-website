@@ -171,7 +171,7 @@ the information needed to deliver their services to us, and they are not permitt
 use it for their own purposes.
 
 The main providers are Supabase (accounts and database), Stripe (payments, refunds,
-and disputes), Vercel (Portal hosting), Cloudflare (website delivery, security, and
+and disputes), Cloudflare (Portal hosting, website delivery, security, and
 cookieless analytics and the bot check in the free web preview; and backup delivery of transactional email), Resend
 (transactional email), Anthropic (AI answers in the Portal assistant and the free web
 preview), and Google (advertising measurement, only with your consent).

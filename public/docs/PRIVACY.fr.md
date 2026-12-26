@@ -194,7 +194,7 @@ consentement. Ces prestataires ne traitent que les informations nécessaires à 
 leurs services et ne sont pas autorisés à les utiliser à leurs propres fins.
 
 Les principaux prestataires sont Supabase (comptes et base de données), Stripe (paiements,
-remboursements et litiges), Vercel (hébergement du Portal), Cloudflare (diffusion et sécurité
+remboursements et litiges), Cloudflare (hébergement du Portal, diffusion et sécurité
 du site web, analytique sans cookie et vérification anti-robot de l'aperçu web gratuit ; et envoi de secours des e-mails transactionnels), Resend (e-mails transactionnels), Anthropic (réponses par
 IA de l'assistant du Portal et de l'aperçu web gratuit) et Google (mesure publicitaire, uniquement avec votre
 consentement).

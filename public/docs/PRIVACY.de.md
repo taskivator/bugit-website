@@ -191,7 +191,7 @@ die Informationen, die zur Erbringung ihrer Leistung für uns erforderlich sind,
 nicht für eigene Zwecke nutzen.
 
 Die wichtigsten Dienstleister sind Supabase (Konten und Datenbank), Stripe (Zahlungen,
-Erstattungen und Streitfälle), Vercel (Hosting des Portals), Cloudflare (Auslieferung und
+Erstattungen und Streitfälle), Cloudflare (Hosting des Portals, Auslieferung und
 Sicherheit der Website, cookiefreie Analyse sowie die Bot-Prüfung in der kostenlosen Webvorschau; außerdem als Ersatzweg für Transaktions-E-Mails), Resend (Transaktions-E-Mails), Anthropic
 (KI-Antworten des Assistenten im Portal und der kostenlosen Webvorschau) und Google (Werbemessung, nur mit Ihrer
 Einwilligung).
